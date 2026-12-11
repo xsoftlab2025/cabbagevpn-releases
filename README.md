@@ -12,15 +12,15 @@ This repository hosts official signed release binaries and SHA-256 checksums for
 
 ## 快速下载 / Downloads
 
-> **最新版本 / Latest Release**: Android `v2.2.48` · macOS `v2.2.105` (Universal) · Windows `v2.2.105` (x64 & ARM64)  
+> **最新版本 / Latest Release**: Android `v2.2.49` · macOS `v2.2.106` (Universal) · Windows `v2.2.106` (x64 & ARM64)  
 > 全部安装包均支持 **HTTP Range 断点续传**，下载中断可直接继续。
 
 | 平台 / Platform | 版本 / Version | GitHub Releases 分流 | 官方直连（支持断点续传） |
 | :--- | :--- | :--- | :--- |
-| **Android (APK)** | `2.2.48 (2248)` | [前往 Releases 下载](https://github.com/xsoftlab2025/cabbagevpn-releases/releases/latest) | [官方直下 APK](https://download.xsoftlab2025.com?type=apk&utm_source=github) · [Google Play](https://play.google.com/store/apps/details?id=com.anonymous.ifapp) |
-| **macOS (Apple Silicon + Intel)** | `2.2.105` | [前往 Releases 下载](https://github.com/xsoftlab2025/cabbagevpn-releases/releases/latest) | [官方直下 DMG](https://download.xsoftlab2025.com?type=dmg&utm_source=github) |
-| **Windows (x64 / 64位)** | `2.2.105` | [前往 Releases 下载](https://github.com/xsoftlab2025/cabbagevpn-releases/releases/latest) | [官方直下 x64 MSIX](https://download.xsoftlab2025.com?type=msix&arch=x64&utm_source=github) |
-| **Windows (ARM64)** | `2.2.105` | [前往 Releases 下载](https://github.com/xsoftlab2025/cabbagevpn-releases/releases/latest) | [官方直下 ARM64 MSIX](https://download.xsoftlab2025.com?type=msix&arch=arm64&utm_source=github) |
+| **Android (APK)** | `2.2.49 (2249)` | [前往 Releases 下载](https://github.com/xsoftlab2025/cabbagevpn-releases/releases/latest) | [官方直下 APK](https://download.xsoftlab2025.com?type=apk&utm_source=github) · [Google Play](https://play.google.com/store/apps/details?id=com.anonymous.ifapp) |
+| **macOS (Apple Silicon + Intel)** | `2.2.106` | [前往 Releases 下载](https://github.com/xsoftlab2025/cabbagevpn-releases/releases/latest) | [官方直下 DMG](https://download.xsoftlab2025.com?type=dmg&utm_source=github) |
+| **Windows (x64 / 64位)** | `2.2.106` | [前往 Releases 下载](https://github.com/xsoftlab2025/cabbagevpn-releases/releases/latest) | [官方直下 x64 MSIX](https://download.xsoftlab2025.com?type=msix&arch=x64&utm_source=github) |
+| **Windows (ARM64)** | `2.2.106` | [前往 Releases 下载](https://github.com/xsoftlab2025/cabbagevpn-releases/releases/latest) | [官方直下 ARM64 MSIX](https://download.xsoftlab2025.com?type=msix&arch=arm64&utm_source=github) |
 
 ---
 
@@ -46,7 +46,7 @@ This repository hosts official signed release binaries and SHA-256 checksums for
 shasum -a 256 -c SHA256SUMS.txt
 
 # Windows PowerShell
-Get-FileHash .\CabbageVPN_2.2.105.0-x64.msix -Algorithm SHA256
+Get-FileHash .\CabbageVPN_2.2.106.0-x64.msix -Algorithm SHA256
 ```
 
 ### 2. 各平台安装提示
