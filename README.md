@@ -26,8 +26,8 @@ This repository hosts official signed release binaries and SHA-256 checksums for
 
 ## 核心特性 / Highlights
 
-- **多平台同步支持**：单个账号支持最多 **5 台设备同时在线**（Android / Windows / macOS）。
-- **Android 免 Root 热点共享**：手机开启 VPN 后可直接通过 Wi-Fi 热点共享给 PS5、Switch、Xbox、电视、Apple TV 或电脑使用。
+- **多平台支持 / Multi-platform support**：一个账号最多绑定 **5 台设备**，支持 Android、Windows 和 macOS。
+  Link up to **5 devices** per account across Android, Windows, and macOS.
 - **高速稳定线路**：覆盖美国、日本、新加坡等多地区高速节点，支持智能分流与自动择优连接。
 - **灵活套餐与新客礼遇**：
   - 官网与客户端内置新用户免费体验；
