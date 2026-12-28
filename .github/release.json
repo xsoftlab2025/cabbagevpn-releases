@@ -1,0 +1,15 @@
+{
+  "android": "2.2.52",
+  "versionCode": 2252,
+  "apkSha256": "cb8581a0573aa59bbe8a376bfc30b6fa96455384b01b98aded759dd20b6a1f69",
+  "notes": [
+    "优化 Android 分享与邀请体验，方便查看邀请进度和奖励。",
+    "优化试用结束提示、会员到期提醒和套餐价格展示。"
+  ],
+  "desktopSource": "v2.2.51-desktop-2.2.106",
+  "desktopSha256": {
+    "CabbageVPN-2.2.106.dmg": "aa72653e0e4c099cb2dd1cf3222e51f361229e1e08452eb7b5c9580a110a7a44",
+    "CabbageVPN_2.2.106.0-arm64.msix": "e9ee39eabe92f59169ee6e075c996b614bd4756ec78e9c3e041a76f69f699dba",
+    "CabbageVPN_2.2.106.0-x64.msix": "2cb4f5fdf875f654c1b70c64687cc621a6f4b939647ed34b8bcc27088a002681"
+  }
+}
